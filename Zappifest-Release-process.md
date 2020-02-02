@@ -6,7 +6,7 @@ Releasing a new version of Zappifest means updating the zappifest formula in app
   * Bump major version X if you're breaking the API
   * Bump minor version Y if you're adding a new feature
   * Bump patch version Z if you're fixing a bug
-* Go to [release tab](https://github.com/applicaster/zappifest/releases. Draft a new release, add the tag corresponding to the release version, and fill in the release name and summary.
+* Go to [release tab](https://github.com/applicaster/zappifest/releases). Draft a new release, add the tag corresponding to the release version, and fill in the release name and summary.
 * Once your release is published, download the source tarball. If using Safari, it will automatically try to unzip the tarball, so it is better for this step to use either Chrome or Firefox. The tarball url should be something like this `https://github.com/applicaster/zappifest/archive/X.Y.Z.tar.gz`
 * you will need to get the sha256 checksum of the tarball. In order to do this you can run either of this commands (assuming the file is in your `~/Download` folder):
 ```bash
